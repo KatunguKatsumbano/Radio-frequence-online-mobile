@@ -1,0 +1,16 @@
+name: radio_exam_app
+description: Examen programmation mobile BAC 2
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  audioplayers: ^5.2.1
+  waveform_flutter: ^1.0.0
+
+flutter:
+  uses-material-design: true
